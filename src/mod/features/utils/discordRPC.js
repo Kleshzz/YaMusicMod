@@ -94,7 +94,7 @@ async function updateActivity() {
     if (playerState.showModButton) {
       rpcRequest.buttons.push({
         label: "💻 Yandex Music Mod",
-        url: "https://github.com/Stephanzion/YandexMusicBetaMod",
+        url: "https://github.com/Kleshzz/YaMusicMod",
       });
     }
 

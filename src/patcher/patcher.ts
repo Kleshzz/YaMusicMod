@@ -152,7 +152,7 @@ export async function processBuild(build: AppBuild) {
     Object.entries(packageJsonContents.devDependencies).filter(([key]) => !bannedDependencies.includes(key)),
   );
   packageJsonContents.name = "YandexMusicMod";
-  packageJsonContents.author = "Stephanzion [github.com/Stephanzion]";
+  packageJsonContents.author = "Kleshzz [github.com/Kleshzz]";
   packageJsonContents.build = {
     appId: "ru.yandex.desktop.music.mod",
     productName: "Яндекс Музыка",
